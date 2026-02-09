@@ -105,6 +105,9 @@ Place, Suite 330, Boston, MA 02111-1307 USA
 #define _AMD_ARCTURUS(op) \
     {PCI_VENDOR_ID_ATI, 0x738c, op, DEVICE_INFO(AMD_VEGA20)} //Instinct MI100
 
+#define _AMD_NAVI31(op) \
+    {PCI_VENDOR_ID_ATI, 0x744c, op, DEVICE_INFO(AMD_NAVI31)} /* RX 7900 XTX */
+
 #define _AMD_NAVI32(op) \
     {PCI_VENDOR_ID_ATI, 0x747e, op, DEVICE_INFO(AMD_NAVI32)} // RX 7800 XT
 
@@ -118,6 +121,7 @@ static const struct vendor_reset_cfg vendor_reset_devices[] = {
     _AMD_NAVI14(&amd_navi10_ops),
     _AMD_NAVI12(&amd_navi10_ops),
     _AMD_ARCTURUS(&amd_vega20_ops),
+    _AMD_NAVI31(&amd_navi31_ops),
     _AMD_NAVI32(&amd_navi32_ops),
 
     /* end of array guard */
